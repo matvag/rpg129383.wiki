@@ -65,18 +65,7 @@ Le classi dipendono da astrazioni, non da implementazioni concrete:
 - `Ladro`, `Combattimento` e `GeneratoreDungeon` ricevono il `Dado` dal costruttore
   (*dependency injection*).
 
-## Classi astratte e interfacce: criterio di scelta
-
-| Usata una **classe astratta** quando… | Usata un'**interfaccia** quando… |
-|---|---|
-| le sottoclassi condividono **campi** e codice | serve solo un **contratto** (cosa si può fare) |
-| `Personaggio`, `Eroe`, `OggettoBase` | `Combattente`, `Oggetto`, `Stanza`, `GestoreSalvataggi`, `Navigatore` |
-
-`Stanza` è un'interfaccia perché non ha campi in comune: il metodo `getNemico()` è un
-metodo `default` che restituisce "nessun nemico", e solo le stanze di combattimento
-lo ridefiniscono.
-
-## Altre scelte di Clean Code
+## Scelte di Clean Code
 - **Nomi significativi** in italiano per classi, metodi e variabili.
 - **Costanti con nome** al posto di numeri "magici" (es. `PROBABILITA_FUGA`, `DANNO_MINIMO`).
 - **Incapsulamento:** campi `private`; i metodi per le sottoclassi sono `protected`
