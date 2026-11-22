@@ -18,7 +18,7 @@ Stile CSS: generazione e messa a punto del foglio di stile stile.css per l'inter
 
 README e Wiki: aiuto nella stesura, nella correzione lessicale e nella strutturazione per la Wiki.
 
-⚖️ Livello di intervento personale
+##Livello di intervento personale
 
 Codice scritto interamente da me: tutto il codice del progetto è stato scritto e sviluppato da me, utilizzando l'AI solo per confrontarmi e trarre spunti sulle attività elencate sopra.
 
